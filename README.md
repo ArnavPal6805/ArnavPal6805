@@ -10,8 +10,8 @@
 <p align="center">
   <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0d0d0d?style=for-the-badge&logo=linkedin&logoColor=ff7a00" /></a>
   <a href="mailto:pal.arnav68@gmail.com"><img src="https://img.shields.io/badge/Send_a_Scroll-0d0d0d?style=for-the-badge&logo=gmail&logoColor=ff7a00" /></a>
-  <a href="https://github.com/ArnavPal"><img src="https://img.shields.io/badge/GitHub-0d0d0d?style=for-the-badge&logo=github&logoColor=ff7a00" /></a>
-  <img src="https://komarev.com/ghpvc/?username=ArnavPal&style=for-the-badge&color=ff7a00&label=SHINOBI+SIGHTINGS" />
+  <a href="https://github.com/ArnavPal6805"><img src="https://img.shields.io/badge/GitHub-0d0d0d?style=for-the-badge&logo=github&logoColor=ff7a00" /></a>
+  <img src="https://komarev.com/ghpvc/?username=ArnavPal6805&style=for-the-badge&color=ff7a00&label=SHINOBI+SIGHTINGS" />
 </p>
 
 ---
@@ -43,7 +43,7 @@ Optic disc & cup segmentation on fundus images. A UNet with a MobileNetV2 encode
 
 `PyTorch` `UNet` `Stable Diffusion` `Medical Imaging`
 
-[📜 Open scroll →](https://github.com/ArnavPal/REPO_NAME)
+[📜 Open scroll →](https://github.com/ArnavPal6805/REPO_NAME)
 
 </td>
 <td width="50%" valign="top">
@@ -53,7 +53,7 @@ An RL agent that learns to solve the Rubik's Cube inside a custom **Gymnasium** 
 
 `PyTorch` `Gymnasium` `Deep RL` `Three.js`
 
-[📜 Open scroll →](https://github.com/ArnavPal/REPO_NAME)
+[📜 Open scroll →](https://github.com/ArnavPal6805/REPO_NAME)
 
 </td>
 </tr>
@@ -65,7 +65,7 @@ Industrial defect segmentation where a **text prompt guides a ResUNet** to what 
 
 `PyTorch` `Vision-Language` `Segmentation`
 
-[📜 Open scroll →](https://github.com/ArnavPal/REPO_NAME)
+[📜 Open scroll →](https://github.com/ArnavPal6805/REPO_NAME)
 
 </td>
 <td width="50%" valign="top">
@@ -75,7 +75,7 @@ A full-stack personal finance app that keeps your ryō in check. Typed React fro
 
 `FastAPI` `React` `TypeScript` `PostgreSQL` `Docker`
 
-[📜 Open scroll →](https://github.com/ArnavPal/REPO_NAME)
+[📜 Open scroll →](https://github.com/ArnavPal6805/REPO_NAME)
 
 </td>
 </tr>
@@ -139,16 +139,16 @@ A camera-based lookout spotting missing safety gear with **YOLOv8**, with violat
 ## 📊 `Training Ground Stats`
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ArnavPal&show_icons=true&hide_border=true&bg_color=0d0d0d&title_color=ff7a00&icon_color=ff3c00&text_color=ffffff&include_all_commits=true&count_private=true&custom_title=Chakra%20Level" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArnavPal&layout=compact&hide_border=true&bg_color=0d0d0d&title_color=ff7a00&text_color=ffffff&langs_count=8&custom_title=Most%20Used%20Jutsu" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ArnavPal6805&show_icons=true&hide_border=true&bg_color=0d0d0d&title_color=ff7a00&icon_color=ff3c00&text_color=ffffff&custom_title=Chakra%20Level" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArnavPal6805&layout=compact&hide_border=true&bg_color=0d0d0d&title_color=ff7a00&text_color=ffffff&langs_count=8&custom_title=Most%20Used%20Jutsu" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=ArnavPal&hide_border=true&background=0d0d0d&ring=ff7a00&fire=ff3c00&currStreakLabel=ff7a00&sideLabels=ff7a00&currStreakNum=ffffff&sideNums=ffffff&dates=aaaaaa&stroke=333333" />
+  <img src="https://streak-stats.demolab.com?user=ArnavPal6805&hide_border=true&background=0d0d0d&ring=ff7a00&fire=ff3c00&currStreakLabel=ff7a00&sideLabels=ff7a00&currStreakNum=ffffff&sideNums=ffffff&dates=aaaaaa&stroke=333333" />
 </p>
 
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=ArnavPal&bg_color=0d0d0d&color=ffffff&line=ff7a00&point=ff3c00&area=true&area_color=ff7a00&hide_border=true&custom_title=Daily%20Training%20Log" />
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=ArnavPal6805&bg_color=0d0d0d&color=ffffff&line=ff7a00&point=ff3c00&area=true&area_color=ff7a00&hide_border=true&custom_title=Daily%20Training%20Log" />
 </p>
 
 ---
