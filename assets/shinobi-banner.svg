@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#07070b"/>
+      <stop offset="0.65" stop-color="#170b04"/>
+      <stop offset="1" stop-color="#2a1205"/>
+    </linearGradient>
+    <radialGradient id="moonGlow">
+      <stop offset="0" stop-color="#ff7a00" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#ff7a00" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="moon" cx="0.4" cy="0.38">
+      <stop offset="0" stop-color="#ffc066"/>
+      <stop offset="0.6" stop-color="#ff8a1f"/>
+      <stop offset="1" stop-color="#e04a00"/>
+    </radialGradient>
+    <radialGradient id="cyanGlow">
+      <stop offset="0" stop-color="#4fd1c5" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#4fd1c5" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <path id="leaf" d="M0,-8 C6,-4 6,4 0,8 C-6,4 -6,-4 0,-8 Z M0,-8 L0,8"/>
+    <clipPath id="typeClip">
+      <rect x="88" y="222" height="34" width="0">
+        <animate attributeName="width" values="0;330;330;0" keyTimes="0;0.4;0.9;1" dur="6s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <style>
+    .t { font-family: 'Courier New', Courier, monospace; }
+    .leaf { fill: #ff7a00; stroke: #b34700; stroke-width: 0.8; opacity: 0.85; }
+    .star { fill: #fff; animation: twinkle 3s ease-in-out infinite; }
+    .spin { animation: spin 24s linear infinite; }
+    .shuriken { animation: spin 2.2s linear infinite; }
+    .cloud { animation: drift 18s ease-in-out infinite alternate; }
+    .glyph { fill: #4fd1c5; font-size: 12px; opacity: 0; animation: rise 3s ease-out infinite; }
+    .flicker { animation: flicker 2.5s ease-in-out infinite; }
+    .cursor { animation: blink 0.8s steps(1) infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes fall {
+      0%   { transform: translate(0, -30px) rotate(0deg); }
+      50%  { transform: translate(-60px, 200px) rotate(270deg); }
+      100% { transform: translate(-150px, 460px) rotate(540deg); }
+    }
+    @keyframes twinkle { 0%,100% { opacity: 0.2; } 50% { opacity: 1; } }
+    @keyframes drift { from { transform: translateX(0); } to { transform: translateX(-90px); } }
+    @keyframes rise {
+      0% { opacity: 0; transform: translateY(0); }
+      20% { opacity: 1; }
+      100% { opacity: 0; transform: translateY(-55px); }
+    }
+    @keyframes flicker { 0%,100% { opacity: 0.9; } 50% { opacity: 0.55; } }
+    @keyframes blink { 0% { opacity: 1; } 50% { opacity: 0; } }
+  </style>
+
+  <!-- sky -->
+  <rect width="1200" height="420" fill="url(#sky)"/>
+
+  <!-- stars -->
+  <circle class="star" cx="120" cy="40" r="1.3"/>
+  <circle class="star" cx="300" cy="25" r="1" style="animation-delay:-1s"/>
+  <circle class="star" cx="560" cy="60" r="1.4" style="animation-delay:-2s"/>
+  <circle class="star" cx="680" cy="30" r="1" style="animation-delay:-0.5s"/>
+  <circle class="star" cx="760" cy="95" r="1.2" style="animation-delay:-1.7s"/>
+  <circle class="star" cx="1120" cy="50" r="1.3" style="animation-delay:-2.4s"/>
+  <circle class="star" cx="1160" cy="140" r="1" style="animation-delay:-0.9s"/>
+  <circle class="star" cx="620" cy="150" r="1" style="animation-delay:-1.3s"/>
+
+  <!-- moon -->
+  <circle cx="930" cy="170" r="210" fill="url(#moonGlow)"/>
+  <circle cx="930" cy="170" r="112" fill="url(#moon)"/>
+  <g transform="translate(930,170)">
+    <g class="spin">
+      <path d="M0,0 C10,-20 40,-10 35,15 C30,45 -15,52 -38,26 C-62,-4 -42,-58 2,-62 C52,-66 88,-22 78,30"
+            fill="none" stroke="#a83f00" stroke-width="3" stroke-linecap="round" opacity="0.35"/>
+    </g>
+  </g>
+
+  <!-- clouds across moon -->
+  <g class="cloud">
+    <rect x="840" y="120" width="190" height="9" rx="4.5" fill="#0d0d0d" opacity="0.55"/>
+    <rect x="900" y="134" width="150" height="7" rx="3.5" fill="#0d0d0d" opacity="0.45"/>
+  </g>
+  <g class="cloud" style="animation-duration:24s">
+    <rect x="800" y="240" width="170" height="8" rx="4" fill="#0d0d0d" opacity="0.5"/>
+  </g>
+
+  <!-- distant rooftops -->
+  <path fill="#140a04" d="M0,420 L0,300 L40,300 Q60,295 75,282 L150,282 Q165,295 185,300 L185,320 L330,320 L330,295 Q350,290 362,278 L430,278 Q442,290 462,295 L462,330 L620,330 L620,300 Q640,294 655,282 L720,282 Q735,294 755,300 L755,330 L1200,330 L1200,420 Z"/>
+
+  <!-- front rooftops -->
+  <path fill="#050505" d="M0,420 L0,350 L60,350 Q90,345 110,325 L230,325 Q250,345 280,350 L280,370 L340,370 L340,340 Q365,335 380,318 L470,318 Q485,335 510,340 L510,380 L600,380 L600,360 L700,360 L700,345 Q740,338 770,305 L1010,305 Q1040,338 1080,345 L1080,365 L1200,365 L1200,420 Z"/>
+  <path d="M770,305 L760,298 M1010,305 L1020,298 M110,325 L100,318 M230,325 L240,318" stroke="#050505" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- ninja silhouette -->
+  <g fill="#050505">
+    <!-- katana on back -->
+    <line x1="880" y1="200" x2="926" y2="262" stroke="#050505" stroke-width="4" stroke-linecap="round"/>
+    <!-- scarf -->
+    <path>
+      <animate attributeName="d" dur="1.6s" repeatCount="indefinite"
+        values="M912,220 Q935,212 955,222 Q970,230 992,224 L990,231 Q968,237 953,229 Q934,220 913,228 Z;
+                M912,220 Q935,226 955,216 Q972,208 992,216 L990,223 Q970,215 953,223 Q934,233 913,228 Z;
+                M912,220 Q935,212 955,222 Q970,230 992,224 L990,231 Q968,237 953,229 Q934,220 913,228 Z"/>
+    </path>
+    <!-- head + hood -->
+    <circle cx="900" cy="207" r="13"/>
+    <path d="M887,207 Q890,190 904,192 Q916,196 913,210 Z"/>
+    <!-- torso -->
+    <path d="M885,222 Q900,215 915,222 L920,263 L880,263 Z"/>
+    <!-- arm holding device -->
+    <path d="M887,227 L866,248 L871,254 L893,236 Z"/>
+    <!-- other arm -->
+    <path d="M913,226 L925,257 L919,259 L908,233 Z"/>
+    <!-- legs -->
+    <path d="M882,262 L877,305 L888,305 L899,272 L904,305 L915,305 L918,262 Z"/>
+  </g>
+
+  <!-- glowing tablet -->
+  <ellipse class="flicker" cx="862" cy="250" rx="34" ry="24" fill="url(#cyanGlow)"/>
+  <rect x="849" y="242" width="26" height="17" rx="2" fill="#4fd1c5" filter="url(#glow)" transform="rotate(-15 862 250)"/>
+
+  <!-- rising code glyphs -->
+  <text class="t glyph" x="840" y="236">&lt;/&gt;</text>
+  <text class="t glyph" x="866" y="232" style="animation-delay:-1s">{ }</text>
+  <text class="t glyph" x="850" y="228" style="animation-delay:-2s">01</text>
+
+  <!-- title -->
+  <text class="t" x="72" y="92" fill="#ff7a00" font-size="22" letter-spacing="8">コード忍者</text>
+  <text class="t" x="70" y="152" fill="#ff7a00" font-size="66" font-weight="bold" filter="url(#blur)" opacity="0.7">ARNAV PAL</text>
+  <text class="t" x="70" y="152" fill="#ffffff" font-size="66" font-weight="bold">ARNAV PAL</text>
+
+  <!-- spinning shuriken -->
+  <g transform="translate(455,130)">
+    <g class="shuriken">
+      <path d="M0,-20 L5,-5 L20,0 L5,5 L0,20 L-5,5 L-20,0 L-5,-5 Z" fill="#c9c9c9" stroke="#ff7a00" stroke-width="1"/>
+      <circle r="3" fill="#07070b"/>
+    </g>
+  </g>
+
+  <text class="t" x="72" y="192" fill="#ff9d3c" font-size="18" letter-spacing="2">// CODE SHINOBI · AI ENGINEER · SDE</text>
+
+  <!-- terminal -->
+  <rect x="70" y="215" width="430" height="46" rx="6" fill="#0d0d0d" stroke="#ff7a00" stroke-opacity="0.7"/>
+  <text class="t" x="88" y="244" fill="#4fd1c5" font-size="16" clip-path="url(#typeClip)">$ jutsu --summon diffusion_model</text>
+  <rect class="cursor" y="230" width="9" height="18" fill="#ff7a00">
+    <animate attributeName="x" values="88;418;418;88" keyTimes="0;0.4;0.9;1" dur="6s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- chakra bar -->
+  <text class="t" x="72" y="296" fill="#ff7a00" font-size="13" letter-spacing="3">CHAKRA</text>
+  <rect x="140" y="286" width="300" height="10" rx="5" fill="none" stroke="#ff7a00" stroke-opacity="0.6"/>
+  <rect x="142" y="288" height="6" rx="3" fill="#ff7a00" filter="url(#glow)" width="0">
+    <animate attributeName="width" values="0;296;296;0" keyTimes="0;0.5;0.9;1" dur="6s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- falling leaves -->
+  <g transform="translate(140,0)"><use href="#leaf" class="leaf" style="animation:fall 10s linear infinite -2s"/></g>
+  <g transform="translate(330,0)"><use href="#leaf" class="leaf" style="animation:fall 12s linear infinite -7s"/></g>
+  <g transform="translate(520,0)"><use href="#leaf" class="leaf" style="animation:fall 9s linear infinite -4s"/></g>
+  <g transform="translate(690,0)"><use href="#leaf" class="leaf" style="animation:fall 11s linear infinite -9s"/></g>
+  <g transform="translate(820,0)"><use href="#leaf" class="leaf" style="animation:fall 13s linear infinite -1s"/></g>
+  <g transform="translate(1000,0)"><use href="#leaf" class="leaf" style="animation:fall 10s linear infinite -6s"/></g>
+  <g transform="translate(1150,0)"><use href="#leaf" class="leaf" style="animation:fall 12s linear infinite -3s"/></g>
+  <g transform="translate(420,0)"><use href="#leaf" class="leaf" style="animation:fall 14s linear infinite -11s"/></g>
+
+  <!-- bottom glow line -->
+  <rect x="0" y="417" width="1200" height="3" fill="#ff7a00" filter="url(#glow)"/>
+</svg>
