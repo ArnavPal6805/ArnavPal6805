@@ -1,6 +1,6 @@
 <!-- ═══════════════════════ 🍥 HEADER 🍥 ═══════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0d0d0d,45:ff7a00,100:ff3c00&text=ARNAV%20PAL&fontColor=ffffff&fontSize=64&fontAlignY=36&desc=%F0%9F%8D%A5%20Code%20Shinobi%20%E2%80%A2%20AI%20Engineer%20%E2%80%A2%20SDE%20%F0%9F%8D%A5&descAlignY=58&descSize=18&animation=fadeIn" />
+  <img src="./assets/shinobi-banner.svg" width="100%" alt="Arnav Pal — Code Shinobi" />
 </p>
 
 <p align="center">
